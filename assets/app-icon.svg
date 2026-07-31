@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>BrainDrip app icon</title>
+  <rect x="0" y="0" width="1024" height="1024" fill="#0b0e17"/>
+  <ellipse cx="512" cy="512" rx="420" ry="130"
+           fill="none" stroke="#f2b84b" stroke-opacity="0.5" stroke-width="16"
+           transform="rotate(-18 512 512)"/>
+  <path d="M 512 180
+           C 640 320, 742 440, 742 560
+           C 742 730, 620 860, 512 860
+           C 404 860, 282 730, 282 560
+           C 282 440, 384 320, 512 180
+           Z"
+        fill="#f2b84b"/>
+</svg>
